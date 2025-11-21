@@ -1,0 +1,7 @@
+{
+  "name": "Zenith Weather ",
+  "description": "A smart weather dashboard powered by Open-Meteo data and Gemini AI insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
